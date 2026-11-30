@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1046,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-113",
+  "project": "mortgage-broker-central-coast-fees-explained-b807455ef8759d7bc2",
+  "parent_t1_ref": "financebrokercentralcoast-155",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast fees explained",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-central-coast-fees-explained-b807455ef8759d7bc2/",
+  "tier": "T2",
+  "writeback_nonce": "550979dc83d620bf",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/financebrokercentralcoast-155/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
